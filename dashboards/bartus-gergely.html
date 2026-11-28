@@ -132,9 +132,9 @@
       </div>
     </div>
     <div class="header-stats">
-      <div class="header-stat"><div class="val" id="pPpg" style="color:var(--text-dim)">11.0</div><div class="label">PPG</div></div>
-      <div class="header-stat"><div class="val" id="pGames" style="color:var(--text-dim)">6</div><div class="label">Meccs</div></div>
-      <div class="header-stat"><div class="val" id="pFg3" style="color:var(--text-dim)">5</div><div class="label">3FG</div></div>
+      <div class="header-stat"><div class="val" id="pPpg" style="color:var(--text-dim)">11.1</div><div class="label">PPG</div></div>
+      <div class="header-stat"><div class="val" id="pGames" style="color:var(--text-dim)">7</div><div class="label">Meccs</div></div>
+      <div class="header-stat"><div class="val" id="pFg3" style="color:var(--text-dim)">6</div><div class="label">3FG</div></div>
       <div class="header-stat"><div class="val" id="pMax" style="color:var(--green)">16</div><div class="label">Csúcs</div></div>
       <div class="header-stat"><div class="val" style="color:var(--green)">12/17 (71%)</div><div class="label">Edzés</div></div>
     </div>
@@ -148,10 +148,10 @@
   </div>
 
   <div class="grid grid-4 mb20">
-    <div class="card mini-stat"><div class="big" id="pTotal" style="color:var(--text-dim)">66</div><div class="desc">Összes pont</div></div>
-    <div class="card mini-stat"><div class="big" id="pFtBig" style="color:var(--text-dim)">93%</div><div class="desc" id="pFtDesc">FT% (13/14)</div></div>
-    <div class="card mini-stat"><div class="big" id="pPfPg" style="color:var(--red)">0.5</div><div class="desc">Fault / meccs</div></div>
-    <div class="card mini-stat"><div class="big" id="pShare" style="color:var(--green)">12.6%</div><div class="desc">Csapat pont részesedés</div></div>
+    <div class="card mini-stat"><div class="big" id="pTotal" style="color:var(--text-dim)">78</div><div class="desc">Összes pont</div></div>
+    <div class="card mini-stat"><div class="big" id="pFtBig" style="color:var(--text-dim)">90%</div><div class="desc" id="pFtDesc">FT% (18/20)</div></div>
+    <div class="card mini-stat"><div class="big" id="pPfPg" style="color:var(--red)">0.4</div><div class="desc">Fault / meccs</div></div>
+    <div class="card mini-stat"><div class="big" id="pShare" style="color:var(--green)">13.4%</div><div class="desc">Csapat pont részesedés</div></div>
   </div>
   <div class="grid grid-2 mb20">
     <div class="card">
@@ -163,18 +163,18 @@
       <div style="margin-top:20px;">
         <div class="shot-row">
           <div class="shot-label" style="color:#c0c2ce">3FG</div>
-          <div class="shot-bar-outer"><div class="shot-bar-inner" style="width:39%;background:#c0c2ce;color:#1a1b20;">5 db</div></div>
-          <div class="shot-pct" style="color:#c0c2ce">15 pt</div>
+          <div class="shot-bar-outer"><div class="shot-bar-inner" style="width:43%;background:#c0c2ce;color:#1a1b20;">6 db</div></div>
+          <div class="shot-pct" style="color:#c0c2ce">18 pt</div>
         </div>
         <div class="shot-row">
           <div class="shot-label" style="color:#8b8da0">2FG</div>
-          <div class="shot-bar-outer"><div class="shot-bar-inner" style="width:100%;background:#8b8da0;">19 db</div></div>
-          <div class="shot-pct" style="color:#8b8da0">38 pt</div>
+          <div class="shot-bar-outer"><div class="shot-bar-inner" style="width:100%;background:#8b8da0;">21 db</div></div>
+          <div class="shot-pct" style="color:#8b8da0">42 pt</div>
         </div>
         <div class="shot-row">
           <div class="shot-label" style="color:#5a5c6a">FT</div>
-          <div class="shot-bar-outer"><div class="shot-bar-inner" style="width:34%;background:#5a5c6a;">13/14</div></div>
-          <div class="shot-pct" style="color:#5a5c6a">13 pt</div>
+          <div class="shot-bar-outer"><div class="shot-bar-inner" style="width:43%;background:#5a5c6a;">18/20</div></div>
+          <div class="shot-pct" style="color:#5a5c6a">18 pt</div>
         </div>
       </div>
       <div style="margin-top:20px;"><div class="chart-wrap" style="height:160px;"><canvas id="shotPie"></canvas></div></div>
@@ -205,7 +205,7 @@
       <div>
         <div style="color:var(--green);font-weight:700;margin-bottom:6px;">Erősségek</div>
         <ul style="padding-left:18px;color:var(--text-dim);">
-          <li><span style="color:#fff;font-weight:600;">Megbízható büntetődobó (93%)</span></li><li><span style="color:#fff;font-weight:600;">Fegyelmezett: 0.5 fault/meccs</span></li>
+          <li><span style="color:#fff;font-weight:600;">Megbízható büntetődobó (90%)</span></li><li><span style="color:#fff;font-weight:600;">Fegyelmezett: 0.4 fault/meccs</span></li>
         </ul>
       </div>
       <div>
@@ -222,10 +222,10 @@ Chart.defaults.color='#8b8da0';
 Chart.defaults.borderColor='rgba(255,255,255,0.06)';
 Chart.defaults.font.family="'Inter',sans-serif";
 
-const games = [{"date": "10.01", "opp": "Bkg Prima Akadémia.", "res": "W", "pts": 12, "fg2": 3, "fg3": 0, "ft": "6/6", "pf": 0, "share": 16.2, "start": true}, {"date": "10.13", "opp": "Pénzügyőr Sportegy.", "res": "L", "pts": 9, "fg2": 2, "fg3": 1, "ft": "2/2", "pf": 0, "share": 15.0, "start": true}, {"date": "10.31", "opp": "Fke", "res": "L", "pts": 8, "fg2": 4, "fg3": 0, "ft": "0/0", "pf": 1, "share": 10.7, "start": true}, {"date": "11.17", "opp": "BKG-Veresegyh.", "res": "W", "pts": 14, "fg2": 4, "fg3": 1, "ft": "3/4", "pf": 0, "share": 15.2, "start": false}, {"date": "11.20", "opp": "Sunshine-NYÍKSE", "res": "W", "pts": 7, "fg2": 3, "fg3": 0, "ft": "1/1", "pf": 1, "share": 6.7, "start": false}, {"date": "11.26", "opp": "Vbw Cekk Cegléd", "res": "W", "pts": 16, "fg2": 3, "fg3": 3, "ft": "1/1", "pf": 1, "share": 13.8, "start": false}];
+const games = [{"date": "10.01", "opp": "Bkg Prima Akadémia.", "res": "W", "pts": 12, "fg2": 3, "fg3": 0, "ft": "6/6", "pf": 0, "share": 16.2, "start": true}, {"date": "10.13", "opp": "Pénzügyőr Sportegy.", "res": "L", "pts": 9, "fg2": 2, "fg3": 1, "ft": "2/2", "pf": 0, "share": 15.0, "start": true}, {"date": "10.31", "opp": "Fke", "res": "L", "pts": 8, "fg2": 4, "fg3": 0, "ft": "0/0", "pf": 1, "share": 10.7, "start": true}, {"date": "11.17", "opp": "BKG-Veresegyh.", "res": "W", "pts": 14, "fg2": 4, "fg3": 1, "ft": "3/4", "pf": 0, "share": 15.2, "start": false}, {"date": "11.20", "opp": "Sunshine-NYÍKSE", "res": "W", "pts": 7, "fg2": 3, "fg3": 0, "ft": "1/1", "pf": 1, "share": 6.7, "start": false}, {"date": "11.26", "opp": "Vbw Cekk Cegléd", "res": "W", "pts": 16, "fg2": 3, "fg3": 3, "ft": "1/1", "pf": 1, "share": 13.8, "start": false}, {"date": "11.28", "opp": "Blf Se", "res": "L", "pts": 12, "fg2": 2, "fg3": 1, "ft": "5/6", "pf": 0, "share": 20.7, "start": false}];
 const maxPts = 16;
-const PVIEWS = {"all": {"games": 6, "total_pts": 66, "ppg": 11.0, "fg2": 19, "fg3": 5, "ft_m": 13, "ft_a": 14, "ft_pct": 93, "pf": 3, "pf_pg": 0.5, "max_pts": 16, "starts": 3, "share_pct": 12.6, "pts_3fg": 15, "pts_2fg": 38, "pts_ft": 13, "q_data": [19, 11, 17, 19], "q_3fg_data": [1, 2, 1, 1], "opp_labels": ["Vbw Cekk Cegléd", "BKG-Veresegyh.", "Bkg Prima Akadémia.", "Pénzügyőr Sportegy.", "Fke", "Sunshine-NYÍKSE"], "opp_ppg_data": [16.0, 14.0, 12.0, 9.0, 8.0, 7.0], "js_games": [{"date": "10.01", "opp": "Bkg Prima Akadémia.", "res": "W", "pts": 12, "fg2": 3, "fg3": 0, "ft": "6/6", "pf": 0, "share": 16.2, "start": true, "hv": "H"}, {"date": "10.13", "opp": "Pénzügyőr Sportegy.", "res": "L", "pts": 9, "fg2": 2, "fg3": 1, "ft": "2/2", "pf": 0, "share": 15.0, "start": true, "hv": "H"}, {"date": "10.31", "opp": "Fke", "res": "L", "pts": 8, "fg2": 4, "fg3": 0, "ft": "0/0", "pf": 1, "share": 10.7, "start": true, "hv": "V"}, {"date": "11.17", "opp": "BKG-Veresegyh.", "res": "W", "pts": 14, "fg2": 4, "fg3": 1, "ft": "3/4", "pf": 0, "share": 15.2, "start": false, "hv": "H"}, {"date": "11.20", "opp": "Sunshine-NYÍKSE", "res": "W", "pts": 7, "fg2": 3, "fg3": 0, "ft": "1/1", "pf": 1, "share": 6.7, "start": false, "hv": "V"}, {"date": "11.26", "opp": "Vbw Cekk Cegléd", "res": "W", "pts": 16, "fg2": 3, "fg3": 3, "ft": "1/1", "pf": 1, "share": 13.8, "start": false, "hv": "H"}], "tech": 0, "unsport": 0}, "home": {"games": 4, "total_pts": 51, "ppg": 12.8, "fg2": 12, "fg3": 5, "ft_m": 12, "ft_a": 13, "ft_pct": 92, "pf": 1, "pf_pg": 0.2, "max_pts": 16, "starts": 2, "share_pct": 14.9, "pts_3fg": 15, "pts_2fg": 24, "pts_ft": 12, "q_data": [15, 11, 13, 12], "q_3fg_data": [1, 2, 1, 1], "opp_labels": ["Vbw Cekk Cegléd", "BKG-Veresegyh.", "Bkg Prima Akadémia.", "Pénzügyőr Sportegy."], "opp_ppg_data": [16.0, 14.0, 12.0, 9.0], "js_games": [{"date": "10.01", "opp": "Bkg Prima Akadémia.", "res": "W", "pts": 12, "fg2": 3, "fg3": 0, "ft": "6/6", "pf": 0, "share": 16.2, "start": true, "hv": "H"}, {"date": "10.13", "opp": "Pénzügyőr Sportegy.", "res": "L", "pts": 9, "fg2": 2, "fg3": 1, "ft": "2/2", "pf": 0, "share": 15.0, "start": true, "hv": "H"}, {"date": "11.17", "opp": "BKG-Veresegyh.", "res": "W", "pts": 14, "fg2": 4, "fg3": 1, "ft": "3/4", "pf": 0, "share": 15.2, "start": false, "hv": "H"}, {"date": "11.26", "opp": "Vbw Cekk Cegléd", "res": "W", "pts": 16, "fg2": 3, "fg3": 3, "ft": "1/1", "pf": 1, "share": 13.8, "start": false, "hv": "H"}], "tech": 0, "unsport": 0}, "away": {"games": 2, "total_pts": 15, "ppg": 7.5, "fg2": 7, "fg3": 0, "ft_m": 1, "ft_a": 1, "ft_pct": 100, "pf": 2, "pf_pg": 1.0, "max_pts": 8, "starts": 1, "share_pct": 8.3, "pts_3fg": 0, "pts_2fg": 14, "pts_ft": 1, "q_data": [4, 0, 4, 7], "q_3fg_data": [0, 0, 0, 0], "opp_labels": ["Fke", "Sunshine-NYÍKSE"], "opp_ppg_data": [8.0, 7.0], "js_games": [{"date": "10.31", "opp": "Fke", "res": "L", "pts": 8, "fg2": 4, "fg3": 0, "ft": "0/0", "pf": 1, "share": 10.7, "start": true, "hv": "V"}, {"date": "11.20", "opp": "Sunshine-NYÍKSE", "res": "W", "pts": 7, "fg2": 3, "fg3": 0, "ft": "1/1", "pf": 1, "share": 6.7, "start": false, "hv": "V"}], "tech": 0, "unsport": 0}};
-const HIGHLIGHT_PTS = 16;
+const PVIEWS = {"all": {"games": 7, "total_pts": 78, "ppg": 11.1, "fg2": 21, "fg3": 6, "ft_m": 18, "ft_a": 20, "ft_pct": 90, "pf": 3, "pf_pg": 0.4, "max_pts": 16, "starts": 3, "share_pct": 13.4, "pts_3fg": 18, "pts_2fg": 42, "pts_ft": 18, "q_data": [21, 17, 20, 20], "q_3fg_data": [1, 3, 1, 1], "opp_labels": ["Vbw Cekk Cegléd", "BKG-Veresegyh.", "Blf Se", "Bkg Prima Akadémia.", "Pénzügyőr Sportegy.", "Fke", "Sunshine-NYÍKSE"], "opp_ppg_data": [16.0, 14.0, 12.0, 12.0, 9.0, 8.0, 7.0], "js_games": [{"date": "10.01", "opp": "Bkg Prima Akadémia.", "res": "W", "pts": 12, "fg2": 3, "fg3": 0, "ft": "6/6", "pf": 0, "share": 16.2, "start": true, "hv": "H"}, {"date": "10.13", "opp": "Pénzügyőr Sportegy.", "res": "L", "pts": 9, "fg2": 2, "fg3": 1, "ft": "2/2", "pf": 0, "share": 15.0, "start": true, "hv": "H"}, {"date": "10.31", "opp": "Fke", "res": "L", "pts": 8, "fg2": 4, "fg3": 0, "ft": "0/0", "pf": 1, "share": 10.7, "start": true, "hv": "V"}, {"date": "11.17", "opp": "BKG-Veresegyh.", "res": "W", "pts": 14, "fg2": 4, "fg3": 1, "ft": "3/4", "pf": 0, "share": 15.2, "start": false, "hv": "H"}, {"date": "11.20", "opp": "Sunshine-NYÍKSE", "res": "W", "pts": 7, "fg2": 3, "fg3": 0, "ft": "1/1", "pf": 1, "share": 6.7, "start": false, "hv": "V"}, {"date": "11.26", "opp": "Vbw Cekk Cegléd", "res": "W", "pts": 16, "fg2": 3, "fg3": 3, "ft": "1/1", "pf": 1, "share": 13.8, "start": false, "hv": "H"}, {"date": "11.28", "opp": "Blf Se", "res": "L", "pts": 12, "fg2": 2, "fg3": 1, "ft": "5/6", "pf": 0, "share": 20.7, "start": false, "hv": "V"}], "tech": 0, "unsport": 0}, "home": {"games": 4, "total_pts": 51, "ppg": 12.8, "fg2": 12, "fg3": 5, "ft_m": 12, "ft_a": 13, "ft_pct": 92, "pf": 1, "pf_pg": 0.2, "max_pts": 16, "starts": 2, "share_pct": 14.9, "pts_3fg": 15, "pts_2fg": 24, "pts_ft": 12, "q_data": [15, 11, 13, 12], "q_3fg_data": [1, 2, 1, 1], "opp_labels": ["Vbw Cekk Cegléd", "BKG-Veresegyh.", "Bkg Prima Akadémia.", "Pénzügyőr Sportegy."], "opp_ppg_data": [16.0, 14.0, 12.0, 9.0], "js_games": [{"date": "10.01", "opp": "Bkg Prima Akadémia.", "res": "W", "pts": 12, "fg2": 3, "fg3": 0, "ft": "6/6", "pf": 0, "share": 16.2, "start": true, "hv": "H"}, {"date": "10.13", "opp": "Pénzügyőr Sportegy.", "res": "L", "pts": 9, "fg2": 2, "fg3": 1, "ft": "2/2", "pf": 0, "share": 15.0, "start": true, "hv": "H"}, {"date": "11.17", "opp": "BKG-Veresegyh.", "res": "W", "pts": 14, "fg2": 4, "fg3": 1, "ft": "3/4", "pf": 0, "share": 15.2, "start": false, "hv": "H"}, {"date": "11.26", "opp": "Vbw Cekk Cegléd", "res": "W", "pts": 16, "fg2": 3, "fg3": 3, "ft": "1/1", "pf": 1, "share": 13.8, "start": false, "hv": "H"}], "tech": 0, "unsport": 0}, "away": {"games": 3, "total_pts": 27, "ppg": 9.0, "fg2": 9, "fg3": 1, "ft_m": 6, "ft_a": 7, "ft_pct": 86, "pf": 2, "pf_pg": 0.7, "max_pts": 12, "starts": 1, "share_pct": 11.3, "pts_3fg": 3, "pts_2fg": 18, "pts_ft": 6, "q_data": [6, 6, 7, 8], "q_3fg_data": [0, 1, 0, 0], "opp_labels": ["Blf Se", "Fke", "Sunshine-NYÍKSE"], "opp_ppg_data": [12.0, 8.0, 7.0], "js_games": [{"date": "10.31", "opp": "Fke", "res": "L", "pts": 8, "fg2": 4, "fg3": 0, "ft": "0/0", "pf": 1, "share": 10.7, "start": true, "hv": "V"}, {"date": "11.20", "opp": "Sunshine-NYÍKSE", "res": "W", "pts": 7, "fg2": 3, "fg3": 0, "ft": "1/1", "pf": 1, "share": 6.7, "start": false, "hv": "V"}, {"date": "11.28", "opp": "Blf Se", "res": "L", "pts": 12, "fg2": 2, "fg3": 1, "ft": "5/6", "pf": 0, "share": 20.7, "start": false, "hv": "V"}], "tech": 0, "unsport": 0}};
+const HIGHLIGHT_PTS = 17;
 
 function renderPlayerGameLog(gms) {
   const tbody = document.getElementById('gameLogBody');
@@ -273,7 +273,7 @@ new Chart(document.getElementById('scoringTrend').getContext('2d'), {
       pointBorderColor:played.map(g=>g.res==='W'?'#00b894':'#e17055'),
       pointRadius:6, pointHoverRadius:9, borderWidth:3,
     }, {
-      label:'Átlag (11.0)', data:played.map(()=>11.0),
+      label:'Átlag (11.1)', data:played.map(()=>11.1),
       borderColor:'rgba(255,255,255,0.2)', borderDash:[6,4],
       pointRadius:0, borderWidth:1, fill:false,
     }]
@@ -292,8 +292,8 @@ new Chart(document.getElementById('scoringTrend').getContext('2d'), {
 new Chart(document.getElementById('shotPie').getContext('2d'), {
   type:'doughnut',
   data: {
-    labels:['3FG (15 pt)','2FG (38 pt)','FT (13 pt)'],
-    datasets:[{ data:[15,38,13], backgroundColor:['#c0c2ce','#8b8da0','#5a5c6a'], borderColor:'#151518', borderWidth:3, hoverOffset:8 }]
+    labels:['3FG (18 pt)','2FG (42 pt)','FT (18 pt)'],
+    datasets:[{ data:[18,42,18], backgroundColor:['#c0c2ce','#8b8da0','#5a5c6a'], borderColor:'#151518', borderWidth:3, hoverOffset:8 }]
   },
   options: { responsive:true, maintainAspectRatio:false, cutout:'60%',
     plugins:{ legend:{ position:'right', labels:{ padding:12, usePointStyle:true, font:{size:11} } } }
@@ -305,11 +305,11 @@ new Chart(document.getElementById('quarterChart').getContext('2d'), {
   data: {
     labels:['Q1','Q2','Q3','Q4'],
     datasets:[{
-      label:'Összes pont', data:[19, 11, 17, 19],
+      label:'Összes pont', data:[21, 17, 20, 20],
       backgroundColor:['rgba(139,141,160,0.6)','rgba(139,141,160,0.6)','rgba(139,141,160,0.6)','rgba(139,141,160,0.6)'],
       borderColor:'#8b8da0', borderWidth:2, borderRadius:6,
     },{
-      label:'3FG bedobva', data:[1, 2, 1, 1],
+      label:'3FG bedobva', data:[1, 3, 1, 1],
       backgroundColor:'rgba(192,194,206,0.6)', borderColor:'#c0c2ce', borderWidth:2, borderRadius:6,
     }]
   },
@@ -323,11 +323,11 @@ new Chart(document.getElementById('quarterChart').getContext('2d'), {
 new Chart(document.getElementById('opponentChart').getContext('2d'), {
   type:'bar',
   data: {
-    labels:["Vbw Cekk Cegléd", "BKG-Veresegyh.", "Bkg Prima Akadémia.", "Pénzügyőr Sportegy.", "Fke", "Sunshine-NYÍKSE"],
+    labels:["Vbw Cekk Cegléd", "BKG-Veresegyh.", "Blf Se", "Bkg Prima Akadémia.", "Pénzügyőr Sportegy.", "Fke", "Sunshine-NYÍKSE"],
     datasets:[{
-      label:'PPG', data:[16.0, 14.0, 12.0, 9.0, 8.0, 7.0],
-      backgroundColor:["rgba(0,184,148,0.6)", "rgba(0,184,148,0.6)", "rgba(139,141,160,0.5)", "rgba(139,141,160,0.5)", "rgba(139,141,160,0.5)", "rgba(225,112,85,0.5)"],
-      borderColor:["#00b894", "#00b894", "#8b8da0", "#8b8da0", "#8b8da0", "#e17055"],
+      label:'PPG', data:[16.0, 14.0, 12.0, 12.0, 9.0, 8.0, 7.0],
+      backgroundColor:["rgba(0,184,148,0.6)", "rgba(0,184,148,0.6)", "rgba(139,141,160,0.5)", "rgba(139,141,160,0.5)", "rgba(139,141,160,0.5)", "rgba(139,141,160,0.5)", "rgba(225,112,85,0.5)"],
+      borderColor:["#00b894", "#00b894", "#8b8da0", "#8b8da0", "#8b8da0", "#8b8da0", "#e17055"],
       borderWidth:2, borderRadius:6,
     }]
   },
